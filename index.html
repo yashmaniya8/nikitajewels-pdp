@@ -747,6 +747,71 @@ footer .pays{gap:8px}footer .pays .payi{border-color:rgba(232,213,168,.28)}
   .expert .btn{width:100%}
   .store{grid-template-columns:44px 1fr;gap:12px}.store .ic{width:42px;height:42px}
 }
+
+/* ===== v3: card-based buying panel ===== */
+.info{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start;min-width:0}.c2,.disp,.ctas{min-width:0}
+.c2{background:#fff;border:1px solid rgba(58,42,30,.08);border-radius:14px;padding:20px 22px;box-shadow:0 1px 0 rgba(58,42,30,.02)}
+.tcard{padding:22px 24px}
+.trow{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.trow h1{font-size:clamp(30px,3vw,42px);line-height:1.1;margin:0;letter-spacing:-.005em;font-weight:500;color:var(--brown-d)}
+.trow .wishb{flex:none;width:46px;height:46px;border-radius:50%;background:var(--beige);display:grid;place-items:center;transition:.3s}
+.trow .wishb:hover{background:var(--champ)}
+.trow .wishb.on svg{fill:var(--gold-d);stroke:var(--gold-d)}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.pl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pricebox{all:unset}
+.price{font-family:var(--serif);font-size:clamp(34px,3.2vw,44px);font-weight:600;color:var(--brown-d);line-height:1}
+.spill{background:#E5EFDF;color:#3F6035;font-size:12px;font-weight:500;padding:5px 12px;border-radius:6px;letter-spacing:.02em}
+.sku{font-size:13px;color:var(--muted);letter-spacing:.04em}.sku b{font-weight:400;color:var(--ink)}
+.mrp{font-size:13px;color:var(--muted);margin-top:8px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.mrp .link-s{font-size:11px;color:var(--gold-d)}
+.tcard .desc{margin:16px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.7;color:var(--brown)}
+.vcard{padding:6px 22px}
+.vr{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.vr:last-child{border:0}
+.vl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--brown-d);white-space:nowrap}
+.vchips{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.vchip{padding:8px 18px;border:1px solid var(--line);border-radius:8px;font-size:14px;background:#fff}
+.vchip.on{border-color:var(--brown);background:var(--brown);color:var(--ivory)}
+.vchip.off{border-style:dashed;color:var(--muted);font-style:italic;font-family:var(--serif);font-size:15px}
+.ctas{display:grid;gap:10px;margin:4px 0 2px}
+.pill{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:999px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;border:1px solid var(--ink);transition:.4s var(--ease);cursor:pointer;width:100%}
+.pill.dark{background:var(--ink);color:var(--ivory)} .pill.dark:hover{background:var(--gold-d);border-color:var(--gold-d)}
+.pill.line{background:transparent;color:var(--ink)} .pill.line:hover{background:var(--ink);color:var(--ivory)}
+.pill.sm{min-height:46px;font-size:11px;letter-spacing:.16em;width:auto;padding:0 22px}
+.disp{display:flex;gap:12px;align-items:center;background:#F6ECD6;border:1px solid rgba(184,147,90,.3);border-radius:10px;padding:14px 18px;font-size:14px;color:var(--brown)}
+.disp svg{color:var(--gold-d);flex:none}.disp b{font-weight:500}
+.qcard{padding:0;overflow:hidden}
+.qh{width:100%;display:flex;gap:14px;align-items:center;padding:18px 22px;text-align:left;font-size:15px;font-weight:400;min-height:60px}
+.qh>span{flex:1;font-weight:500;color:var(--brown-d)}
+.qh svg{color:var(--brown)}.qh .chev{transition:transform .4s var(--ease)}
+.qcard.open .chev{transform:rotate(45deg)}
+.qb{max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.qin{padding:0 22px 22px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--brown)}
+.qbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.deliv{padding:20px 22px}
+.deliv h4{font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:12px;color:var(--brown-d)}
+.pcode{border:1px solid var(--line);border-radius:10px;overflow:hidden;min-height:50px}
+.pcode button{background:var(--brown)}
+.offer2{display:flex;gap:16px;align-items:center;background:var(--beige);border-color:transparent}
+.offer2 svg{color:var(--gold-d);flex:none}.offer2 b{display:block;font-weight:500;font-size:14.5px}.offer2 span{font-size:13px;color:var(--muted)}
+.store2{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center}
+.store2 .ic{width:46px;height:46px;border-radius:50%;background:var(--beige);display:grid;place-items:center;color:var(--gold-d)}
+.store2 small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d)}
+.store2 b{display:block;font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.2}
+.store2 p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.c2.paylist{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:16px 22px}
+.c2.paylist .pl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+@media (max-width:768px){
+  .c2{padding:18px 18px;border-radius:12px}.tcard{padding:18px}
+  .trow h1{font-size:30px}
+  .price{font-size:36px}
+  .vcard{padding:4px 18px}.vr{padding:14px 0}
+  .vl{font-size:11px}.vchip{padding:7px 14px;font-size:13px}
+  .pill{min-height:56px}
+  .store2{grid-template-columns:44px 1fr;gap:12px}.store2 .ic{width:42px;height:42px}.store2 .link-s{grid-column:1/-1}
+  .qh{padding:16px 18px}
+}
 </style>
 </head>
 <body>
@@ -887,42 +952,43 @@ footer .pays{gap:8px}footer .pays .payi{border-color:rgba(232,213,168,.28)}
 
   <!-- INFO -->
   <div class="info" id="info">
-    <div class="toprow"><span class="eyebrow">Rings <span style="opacity:.4">·</span> Women</span>
-      <div class="ticons"><button id="shareb" aria-label="Share"><svg class="ico"><use href="#i-share"/></svg></button><button id="wishb" class="wishb" aria-label="Add to wishlist"><svg class="ico"><use href="#i-heart"/></svg></button></div></div>
-    <h1>Turtle Motif Gold Ring</h1>
-    <div class="idrow"><span>Product ID 15A851</span><span class="dot"></span><span>Rings</span><span class="dot"></span><span>Daily Wear</span></div>
+    <section class="c2 tcard">
+      <div class="trow"><h1>Turtle Motif Gold Ring</h1><button id="wishb" class="wishb" aria-label="Add to wishlist"><svg class="ico"><use href="#i-heart"/></svg></button></div>
+      <div class="prow"><div class="pl"><span class="price" id="price">₹71,046</span><span class="spill">In Stock</span></div><span class="sku">SKU: <b>15A851</b></span></div>
+      <p class="mrp">(MRP inclusive of all taxes) <a class="link-s" href="#pricing" data-open="ai-price">View price details</a></p>
+      <p class="desc" id="desc">This polished gold ring features a sculpted turtle with an openwork shell framed by sparkling clear stones. <span id="descMore" style="display:none">A slim, smooth band complements the detailed design.</span><a class="more" href="#" id="descBtn">Read more</a></p>
+    </section>
 
-    <div class="pricebox"><div class="price" id="price">₹71,046</div><div class="price-sub">(MRP inclusive of all taxes)</div><a class="link-s" href="#pricing" data-open="ai-price">View price details</a></div>
+    <section class="c2 vcard">
+      <div class="vr"><span class="vl">Gold karat:</span><span class="vchips"><span class="vchip on">22KT</span></span></div>
+      <div class="vr"><span class="vl">Metal colour:</span><span class="vchips"><span class="vchip on">Yellow Gold</span></span></div>
+      <div class="vr"><span class="vl">Net weight:</span><span class="vchips"><span class="vchip on">4.950 g</span></span></div>
+      <div class="vr"><span class="vl">Ring size:</span><span class="vchips"><span class="vchip off">Not listed online</span></span></div>
+    </section>
 
-    <p class="desc" id="desc">This polished gold ring features a sculpted turtle with an openwork shell framed by sparkling clear stones. <span id="descMore" style="display:none">A slim, smooth band complements the detailed design.</span><a class="more" href="#" id="descBtn">Read more</a></p>
-
-    <div class="specrow">
-      <div><small>Gold karat</small><b>22KT</b></div>
-      <div><small>Metal colour</small><b>Yellow Gold</b></div>
-      <div><small>Net weight</small><b>4.950 g</b></div>
-      <button class="cust" id="customize"><svg class="ico" width="18" height="18"><use href="#i-spark"/></svg>Customize</button>
+    <div class="ctas" id="cta">
+      <button class="pill dark" id="atc">Add to Cart</button>
+      <button class="pill line" id="buy">Buy Now</button>
     </div>
-    <p class="szn">Ring sizes aren’t listed online for this design — try it on in store, or tap Customize.</p>
 
-    <div class="cta" id="cta">
-      <button class="btn ghost" id="buy"><svg class="ico" width="18" height="18"><use href="#i-bag"/></svg>Buy Now</button>
-      <button class="btn dark" id="atc"><svg class="ico" width="18" height="18"><use href="#i-bag"/></svg>Add to Cart</button>
-    </div>
-    <div class="stockbar"><span class="stock">In Stock</span><span>Free insured shipping on prepaid orders</span></div>
+    <div class="disp"><svg class="ico"><use href="#i-truck"/></svg><span>Delivered within <b>5–7 working days</b> · free insured shipping on prepaid orders</span></div>
 
-    <div class="expert"><div><b>Still unsure what to buy?</b><span>Chat with our team for personalised assistance</span></div><a class="btn ghost" href="#" id="callb" style="padding:12px 18px;min-height:44px;letter-spacing:.16em"><svg class="ico" width="16" height="16"><use href="#i-phone"/></svg>Call us</a></div>
+    <section class="c2 qcard" id="qcard">
+      <button class="qh" id="customize"><svg class="ico"><use href="#i-chat"/></svg><span>Customise this design or have any question?</span><svg class="ico chev"><use href="#i-plus"/></svg></button>
+      <div class="qb"><div class="qin"><p>Ring sizes aren’t listed online for this design. Our team can help with sizing, a custom fit and any questions — or you can try it on in store.</p><div class="qbtns"><button class="pill dark sm" id="custgo">Request customisation</button><a class="pill line sm" href="#" id="callb">Call +91 86556 11061</a></div></div></div>
+    </section>
 
-    <div class="deliv"><h4>Expected delivery</h4>
+    <section class="c2 deliv"><h4>Expected delivery</h4>
       <form class="pcode" id="pinf" onsubmit="return false"><input id="pinv" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit pincode" aria-label="Pincode"><button id="pinb">Check</button></form>
       <div class="pin-res" id="pinr"><svg class="ico" width="18" height="18"><use href="#i-truck"/></svg><span id="pint"></span></div>
       <ul class="dl"><li><svg class="ico"><use href="#i-truck"/></svg>Delivered within 5–7 working days</li><li><svg class="ico"><use href="#i-xx"/></svg>Cash on delivery not available, for security</li></ul>
-    </div>
+    </section>
 
-    <div class="offer"><svg class="ico"><use href="#i-swap"/></svg><div><b>Buy Back Offer</b><span>Exchange your old gold for maximum value</span></div></div>
+    <section class="c2 offer2"><svg class="ico"><use href="#i-swap"/></svg><div><b>Buy Back Offer</b><span>Exchange your old gold for maximum value</span></div></section>
 
-    <div class="store"><div class="ic"><svg class="ico"><use href="#i-pin"/></svg></div><div><small>Try at your nearest store</small><b>Vashi · Sector 17</b><p>Shop 6–9, Grain Merchant Co-op Society, Sector 17, Vashi, Navi Mumbai · Open · Closes 9:00 PM</p></div><a class="link-s" href="#">Get directions</a></div>
+    <section class="c2 store2"><div class="ic"><svg class="ico"><use href="#i-pin"/></svg></div><div><small>Try at your nearest store</small><b>Vashi · Sector 17</b><p>Shop 6–9, Grain Merchant Co-op Society, Sector 17, Vashi, Navi Mumbai · Open · Closes 9:00 PM</p></div><a class="link-s" href="#">Get directions</a></section>
 
-    <div class="paylist"><span class="pl">Secure payments</span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="Visa"><text x="22" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-style="italic" font-size="16" fill="#1A1F71">VISA</text></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="Mastercard"><circle cx="17" cy="12" r="8" fill="#EB001B"/><circle cx="27" cy="12" r="8" fill="#F79E1B" fill-opacity=".92"/><path d="M22 5.8a8 8 0 010 12.4 8 8 0 010-12.4z" fill="#FF5F00"/></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="UPI"><text x="14" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-style="italic" font-size="14" fill="#3C3C3B">UPI</text><path d="M28 5l6 7-6 7z" fill="#F37021"/><path d="M33 5l6 7-6 7z" fill="#097939"/></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="Google Pay"><text x="22" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368" dx="2">Pay</tspan></text></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="BHIM"><text x="22" y="16.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="12.5" letter-spacing=".3"><tspan fill="#F58220">BH</tspan><tspan fill="#00A651">IM</tspan></text></svg></span></div>
+    <section class="c2 paylist"><span class="pl">Secure payments</span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="Visa"><text x="22" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-style="italic" font-size="16" fill="#1A1F71">VISA</text></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="Mastercard"><circle cx="17" cy="12" r="8" fill="#EB001B"/><circle cx="27" cy="12" r="8" fill="#F79E1B" fill-opacity=".92"/><path d="M22 5.8a8 8 0 010 12.4 8 8 0 010-12.4z" fill="#FF5F00"/></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="UPI"><text x="14" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-style="italic" font-size="14" fill="#3C3C3B">UPI</text><path d="M28 5l6 7-6 7z" fill="#F37021"/><path d="M33 5l6 7-6 7z" fill="#097939"/></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="Google Pay"><text x="22" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13"><tspan fill="#4285F4">G</tspan><tspan fill="#5F6368" dx="2">Pay</tspan></text></svg></span><span class="payi" title=""><svg viewBox="0 0 44 24" role="img" aria-label="BHIM"><text x="22" y="16.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="12.5" letter-spacing=".3"><tspan fill="#F58220">BH</tspan><tspan fill="#00A651">IM</tspan></text></svg></span></section>
   </div>
 </section>
 </div>
@@ -1220,9 +1286,9 @@ $$('#atc,#atc2').forEach(b=>b.onclick=()=>{bc++;setC();toast('Added to cart')});
 $('#buy').onclick=()=>toast('Prototype — continues to prepaid checkout');
 function wishToggle(){const on=!$('#wishb').classList.contains('on');[$('#wishb'),$('#wb2')].forEach(b=>b.classList.toggle('on',on));wc+=on?1:-1;setC();toast(on?'Added to wishlist':'Removed from wishlist')}
 $('#wishb').onclick=wishToggle;$('#wb2').onclick=wishToggle;
-$('#shareb').onclick=()=>toast('Link copied (prototype)');
 $('#callb').onclick=e=>{e.preventDefault();toast('Call +91 86556 11061')};
-$('#customize').onclick=()=>toast('Customize — our team will contact you');
+$('#customize').onclick=()=>{const q=$('#qcard'),o=q.classList.toggle('open'),b=q.querySelector('.qb');b.style.maxHeight=o?b.scrollHeight+'px':0};
+$('#custgo').onclick=()=>toast('Prototype — opens a customisation request');
 $('#reqpb').onclick=e=>{e.preventDefault();toast('Prototype — opens a request form')};
 $('#pinb').onclick=()=>{const v=$('#pinv').value.trim(),r=$('#pinr'),t=$('#pint');r.classList.add('on');if(!/^[1-9]\d{5}$/.test(v)){r.classList.add('err');t.textContent='Please enter a valid 6-digit pincode.';return}r.classList.remove('err');t.textContent=`Delivery to ${v}: within 5–7 working days, free and insured on prepaid orders.`};
 $('#pinv').addEventListener('input',e=>e.target.value=e.target.value.replace(/\D/g,''));
